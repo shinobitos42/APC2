@@ -1,13 +1,14 @@
 # ============================================================================
-# CABEÇALHO E AUTORIA
+# IDENTIFICAÇÃO E AUTORIA
 # ============================================================================
-# autores: [
-# gabriel Peres de Oliveira, Gusthavo de Oliveira Silva, marco Antonio Lopes de medeiros, Pedro Vitor de mendonca Furtado.
-# Tutor/monitor da equipe: Danilo Hermano Calegario de Oliveira
-# ]
+# Equipe: nº. 07 - Brasília em Colapso 
+# Integrantes: Gabriel Peres de Oliveira, Gusthavo de Oliveira Silva, Marco Antonio Lopes de Medeiros, Pedro Vitor de Mendonça Furtado.
+# Tutor/Monitor: Danilo Hermano Calegario de Oliveira
 #
-# AQUI COMEÇA A IMPORTAÇÃO DAS BIBLIOTECAS
-# Bibliotecas são pacotes de códigos prontos que ajudam a gente a não ter que reinventar a roda.
+# ============================================================================
+# IMPORTAÇÃO DE BIBLIOTECAS
+# ============================================================================
+# # Bibliotecas são pacotes de códigos prontos que ajudam a gente a não ter que reinventar a roda.
 
 import customtkinter as ctk  # Biblioteca visual (cria a janela, botões, cores).
 import threading             # Permite rodar o jogo e a janela ao mesmo tempo sem travar.
