@@ -135,7 +135,7 @@ def minEco():
 
 # --- NOVA FUNÇÃO: CARREGAR O JSON ---
 def carregar_eventos_do_arquivo():
-    nome_arquivo = "eventos_500_narrativos.json"
+    nome_arquivo = "eventos.json"
     
     if not os.path.exists(nome_arquivo):
         print(f"ERRO CRÍTICO: O arquivo '{nome_arquivo}' não foi encontrado na pasta!")
