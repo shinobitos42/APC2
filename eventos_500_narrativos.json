@@ -1,0 +1,302 @@
+[
+    {
+        "titulo": "DATACENTER NO LAGO",
+        "texto": "Uma Big Tech propõe instalar um datacenter subaquático no Lago Paranoá para economizar refrigeração. Especialistas alertam sobre o aquecimento da água afetar a fauna.",
+        "sim": { "pop": 0, "eco": 30, "meio": -30, "tec": 25, "msg": "Servidores resfriados, mas peixes mortos boiam no lago." },
+        "nao": { "pop": 0, "eco": -10, "meio": 15, "tec": -10, "msg": "O lago foi salvo, mas a empresa levou o investimento para São Paulo." }
+    },
+    {
+        "titulo": "IA NO JUDICIÁRIO",
+        "texto": "Startups sugerem usar Inteligência Artificial para julgar pequenas causas no TJDFT, acelerando processos em 500%, mas sem empatia humana.",
+        "sim": { "pop": -15, "eco": 20, "meio": 0, "tec": 30, "msg": "A fila andou! Mas cidadãos reclamam de sentenças robóticas injustas." },
+        "nao": { "pop": 10, "eco": -10, "meio": 0, "tec": -15, "msg": "A justiça continua humana, porém lenta e burocrática." }
+    },
+    {
+        "titulo": "MINERAÇÃO NO SOL NASCENTE",
+        "texto": "Galpões clandestinos no Sol Nascente usam 'gatos' de energia para minerar Bitcoin. Legalizar e taxar ou fechar tudo?",
+        "sim": { "pop": 5, "eco": 25, "meio": -20, "tec": 10, "msg": "Arrecadação subiu, mas a rede elétrica da cidade está instável." },
+        "nao": { "pop": -5, "eco": -10, "meio": 10, "tec": -5, "msg": "Galpões fechados. A energia estabilizou, mas perdemos receita digital." }
+    },
+    {
+        "titulo": "LIXO ELETRÔNICO",
+        "texto": "Montanhas de placas-mãe velhas acumulam-se no Lixão da Estrutural. Uma empresa quer incinerar tudo para recuperar ouro, liberando fumaça tóxica.",
+        "sim": { "pop": -20, "eco": 30, "meio": -35, "tec": 10, "msg": "Recuperamos metais preciosos, mas a qualidade do ar despencou." },
+        "nao": { "pop": 10, "eco": -10, "meio": 5, "tec": 0, "msg": "O ar segue limpo, mas o lixo eletrônico continua contaminando o solo." }
+    },
+    {
+        "titulo": "5G NO PARQUE NACIONAL",
+        "texto": "Operadoras querem instalar antenas 5G camufladas dentro da reserva ecológica para cobrir áreas de sombra. Biólogos temem pela radiação na fauna.",
+        "sim": { "pop": 10, "eco": 15, "meio": -20, "tec": 25, "msg": "Internet ultrarrápida na trilha! Mas pássaros migratórios sumiram." },
+        "nao": { "pop": -5, "eco": -5, "meio": 15, "tec": -10, "msg": "A reserva segue intocada. O sinal de celular continua péssimo." }
+    },
+    {
+        "titulo": "HACKATHON CÍVICO",
+        "texto": "A UnB propõe um evento de 72h para hackers criarem soluções para o governo. Custo alto com infraestrutura e prêmios.",
+        "sim": { "pop": 5, "eco": -10, "meio": 0, "tec": 25, "msg": "Surgiram apps incríveis para o cidadão! O dinheiro foi bem gasto." },
+        "nao": { "pop": 0, "eco": 5, "meio": 0, "tec": -15, "msg": "Economizamos verba, mas continuamos usando sistemas dos anos 90." }
+    },
+    {
+        "titulo": "CÂMERAS NOS ÔNIBUS",
+        "texto": "Instalar IA que detecta cansaço em motoristas e superlotação em tempo real. O sindicato diz que é vigilância excessiva.",
+        "sim": { "pop": 10, "eco": -15, "meio": 0, "tec": 20, "msg": "Acidentes diminuíram! Motoristas se sentem vigiados e estressados." },
+        "nao": { "pop": -10, "eco": 5, "meio": 0, "tec": -10, "msg": "Privacidade mantida, mas a ineficiência e acidentes continuam." }
+    },
+    {
+        "titulo": "GOVERNO SEM PAPEL",
+        "texto": "Decreto para digitalizar 100% dos documentos do GDF. Exige demitir arquivistas e comprar servidores caros.",
+        "sim": { "pop": -10, "eco": 10, "meio": 20, "tec": 30, "msg": "Fim da burocracia física! O desemprego no setor administrativo subiu." },
+        "nao": { "pop": 5, "eco": -10, "meio": -15, "tec": -20, "msg": "Mantivemos os empregos, mas toneladas de papel são gastas diariamente." }
+    },
+    {
+        "titulo": "DRONES DE ENTREGA",
+        "texto": "Empresa logística quer testar enxame de drones para entregas no Plano Piloto. Vai reduzir motos, mas criar poluição sonora e visual.",
+        "sim": { "pop": -5, "eco": 20, "meio": -10, "tec": 30, "msg": "Entregas em minutos! O céu de Brasília parece um enxame de abelhas robóticas." },
+        "nao": { "pop": 5, "eco": -10, "meio": 5, "tec": -10, "msg": "O céu continua limpo. O trânsito de motoboys continua caótico." }
+    },
+    {
+        "titulo": "BLOCKCHAIN NA TERRACAP",
+        "texto": "Usar blockchain para registrar lotes e acabar com a grilagem digitalmente. O sistema é caro e consome muita energia.",
+        "sim": { "pop": 10, "eco": 15, "meio": -15, "tec": 35, "msg": "Fim das fraudes imobiliárias! A conta de luz do governo triplicou." },
+        "nao": { "pop": -5, "eco": -10, "meio": 10, "tec": -15, "msg": "Economizamos energia, mas a máfia da terra continua falsificando escrituras." }
+    },
+    {
+        "titulo": "ROBÔS NA LIMPEZA",
+        "texto": "Substituir garis por robôs autônomos de varrição noturna. Mais eficientes, mas geram desemprego em massa na base da pirâmide.",
+        "sim": { "pop": -30, "eco": 20, "meio": 10, "tec": 25, "msg": "Ruas impecáveis ao amanhecer. Protestos de desempregados bloqueiam o Eixão." },
+        "nao": { "pop": 20, "eco": -15, "meio": 0, "tec": -10, "msg": "Empregos salvos. A limpeza continua manual e nem sempre eficiente." }
+    },
+    {
+        "titulo": "ATAQUE RANSOMWARE",
+        "texto": "Hackers criptografaram dados da Secretaria de Saúde. Exigem Bitcoin para liberar. Pagar ou formatar tudo e perder históricos?",
+        "sim": { "pop": 10, "eco": -40, "meio": 0, "tec": 5, "msg": "Pagamos o resgate. Dados recuperados, mas financiamos o crime digital." },
+        "nao": { "pop": -25, "eco": 10, "meio": 0, "tec": -20, "msg": "Não negociamos! Históricos médicos perdidos, caos nos hospitais." }
+    },
+    {
+        "titulo": "WI-FI NAS PARADAS",
+        "texto": "Instalar Wi-Fi gratuito em todas as paradas de ônibus, financiado por anúncios que coletam dados dos usuários.",
+        "sim": { "pop": 15, "eco": 10, "meio": 0, "tec": 15, "msg": "Povo conectado! A privacidade dos dados virou moeda de troca." },
+        "nao": { "pop": -10, "eco": 0, "meio": 0, "tec": -5, "msg": "Privacidade protegida. A população continua gastando seus dados móveis." }
+    },
+    {
+        "titulo": "REAL DIGITAL LOCAL",
+        "texto": "Criar uma criptomoeda oficial do DF para pagar benefícios sociais, rastreando cada centavo gasto.",
+        "sim": { "pop": -10, "eco": 25, "meio": 0, "tec": 30, "msg": "Corrupção no auxílio zerada! Comerciantes sofrem para adaptar os caixas." },
+        "nao": { "pop": 5, "eco": -10, "meio": 0, "tec": -10, "msg": "Seguimos com cartões magnéticos. Desvios continuam ocorrendo." }
+    },
+    {
+        "titulo": "ESCOLA DE PROGRAMAÇÃO",
+        "texto": "Converter bibliotecas públicas abandonadas em centros de ensino de Python e Robótica para jovens carentes.",
+        "sim": { "pop": 20, "eco": 15, "meio": 0, "tec": 20, "msg": "Uma nova geração de programadores nasce na periferia! Custo alto de manutenção." },
+        "nao": { "pop": -5, "eco": 5, "meio": 0, "tec": -10, "msg": "Economizamos verba. As bibliotecas continuam fechadas e sem uso." }
+    },
+    {
+        "titulo": "CARROS AUTÔNOMOS",
+        "texto": "Permitir testes de táxis sem motorista no Eixo Monumental. Promessa de inovação, risco de acidentes de software.",
+        "sim": { "pop": -5, "eco": 20, "meio": 5, "tec": 35, "msg": "Brasília é vitrine tecnológica! Taxistas protestam violentamente." },
+        "nao": { "pop": 10, "eco": -10, "meio": 0, "tec": -15, "msg": "Segurança em primeiro lugar. A tecnologia foi testada em outra capital." }
+    },
+    {
+        "titulo": "EXPORTAÇÃO DE LIXO",
+        "texto": "Países ricos querem pagar para enviar lixo eletrônico para ser 'reciclado' (armazenado) em galpões no DF.",
+        "sim": { "pop": -15, "eco": 35, "meio": -40, "tec": 5, "msg": "Entrou muito dinheiro! Viramos o lixão digital do primeiro mundo." },
+        "nao": { "pop": 5, "eco": -20, "meio": 15, "tec": 0, "msg": "Rejeitamos o lixo tóxico. Perdemos receita fácil." }
+    },
+    {
+        "titulo": "SUPERCOMPUTADOR CLIMÁTICO",
+        "texto": "Comprar um supercomputador para prever secas com precisão absoluta. Custa o orçamento anual da cultura.",
+        "sim": { "pop": -10, "eco": -20, "meio": 25, "tec": 30, "msg": "Previsões exatas salvam lavouras! O setor cultural está falido." },
+        "nao": { "pop": 10, "eco": 10, "meio": -15, "tec": -10, "msg": "Cultura salva. A seca nos pegou de surpresa novamente." }
+    },
+    {
+        "titulo": "VOTO PELO CELULAR",
+        "texto": "Testar sistema de votação para leis distritais via app blockchain. Aumenta participação, mas exclui idosos digitais.",
+        "sim": { "pop": 5, "eco": 0, "meio": 0, "tec": 25, "msg": "Democracia líquida digital! Idosos reclamam que não sabem usar." },
+        "nao": { "pop": 0, "eco": 0, "meio": 0, "tec": -5, "msg": "Mantivemos as audiências públicas presenciais. Participação baixa." }
+    },
+    {
+        "titulo": "FIBRA ÓTICA RURAL",
+        "texto": "Subsidiar cabeamento de fibra ótica para fazendas isoladas no PAD-DF. Alto custo, retorno social longo.",
+        "sim": { "pop": 10, "eco": -15, "meio": 0, "tec": 15, "msg": "O campo está conectado! Produtores usam IoT para economizar água." },
+        "nao": { "pop": -5, "eco": 5, "meio": 0, "tec": -5, "msg": "O campo continua desconectado e ineficiente." }
+    },
+    {
+        "titulo": "ALGORITMO POLICIAL",
+        "texto": "Usar 'Policiamento Preditivo' (IA) para alocar viaturas. Críticos dizem que o algoritmo reforça preconceitos contra áreas pobres.",
+        "sim": { "pop": -20, "eco": 10, "meio": 0, "tec": 20, "msg": "Eficiência policial subiu. Denúncias de abuso em áreas pobres explodiram." },
+        "nao": { "pop": 10, "eco": -5, "meio": 0, "tec": -10, "msg": "Policiamento segue o modelo tradicional. O crime migra rápido." }
+    },
+    {
+        "titulo": "IMPLANTES DE CHIPS",
+        "texto": "Empresa propõe implantar chips subcutâneos em servidores públicos para acesso a prédios e ponto. Voluntário, mas polêmico.",
+        "sim": { "pop": -15, "eco": 15, "meio": 0, "tec": 30, "msg": "Eficiência cyberpunk! Sindicatos chamam de 'marcação de gado'." },
+        "nao": { "pop": 5, "eco": -5, "meio": 0, "tec": -10, "msg": "Recusamos a ciborguização. Crachás de plástico continuam quebrando." }
+    },
+    {
+        "titulo": "JOGOS DIGITAIS NA ESCOLA",
+        "texto": "Substituir aulas de educação física por e-Sports em dias de muito sol. Reduz risco de insolação, aumenta sedentarismo.",
+        "sim": { "pop": 5, "eco": 5, "meio": 0, "tec": 15, "msg": "Alunos amam LoL na aula! Obesidade infantil preocupa médicos." },
+        "nao": { "pop": 0, "eco": 0, "meio": 0, "tec": -5, "msg": "Esportes físicos mantidos. Alunos sofrem no sol do meio-dia." }
+    },
+    {
+        "titulo": "SINAL VERDE INTELIGENTE",
+        "texto": "Trocar todos os semáforos por IA que prioriza fluxo. Obra trava o trânsito por 3 meses.",
+        "sim": { "pop": -10, "eco": 20, "meio": 10, "tec": 20, "msg": "O trânsito flui maravilhosamente agora! Os meses de obra foram um inferno." },
+        "nao": { "pop": 5, "eco": -5, "meio": -5, "tec": -10, "msg": "Semáforos antigos mantidos. Engarrafamentos continuam diários." }
+    },
+    {
+        "titulo": "OBSOLESCÊNCIA PROGRAMADA",
+        "texto": "Criar lei distrital multando empresas que vendem eletrônicos 'feitos para quebrar'. O varejo ameaça sair do DF.",
+        "sim": { "pop": 20, "eco": -20, "meio": 25, "tec": -5, "msg": "Produtos duram mais! Lojas fecharam e demitiram vendedores." },
+        "nao": { "pop": -5, "eco": 15, "meio": -15, "tec": 5, "msg": "O comércio lucra vendendo celular todo ano. O lixo eletrônico cresce." }
+    },
+    {
+        "titulo": "BIOMETRIA NO RESTAURANTE COMUNITÁRIO",
+        "texto": "Exigir biometria para refeições a R$ 1,00 para evitar fraudes. Filas aumentam devido a falhas de leitura.",
+        "sim": { "pop": -10, "eco": 15, "meio": 0, "tec": 10, "msg": "Economizamos comida! Trabalhadores perdem horário de almoço na fila." },
+        "nao": { "pop": 10, "eco": -10, "meio": 0, "tec": -5, "msg": "Almoço rápido e sem burocracia. Alguns comem duas vezes." }
+    },
+    {
+        "titulo": "SERVIDOR NA NUVEM ESTRANGEIRA",
+        "texto": "Mover dados do GDF para nuvem estrangeira barata. Risco de soberania digital.",
+        "sim": { "pop": 0, "eco": 20, "meio": 5, "tec": 10, "msg": "Economia milionária em servidores! Nossos dados estão em outro país." },
+        "nao": { "pop": 0, "eco": -15, "meio": -5, "tec": 5, "msg": "Dados em solo nacional. Custo de manutenção é alto." }
+    },
+    {
+        "titulo": "REALIDADE VIRTUAL NO TURISMO",
+        "texto": "Criar tour VR de Brasília para turistas gringos. Pode diminuir visitas presenciais.",
+        "sim": { "pop": 0, "eco": 10, "meio": 10, "tec": 20, "msg": "O mundo conheceu Brasília digitalmente! Hotéis reclamam de quartos vazios." },
+        "nao": { "pop": 0, "eco": -5, "meio": 0, "tec": -5, "msg": "Turismo tradicional mantido. Gastos com viagens continuam altos." }
+    },
+    {
+        "titulo": "SOFTWARE LIVRE",
+        "texto": "Obrigar uso de Linux em todos os PCs do governo. Economiza licenças, mas funcionários não sabem usar.",
+        "sim": { "pop": -10, "eco": 25, "meio": 0, "tec": 15, "msg": "Adeus custos com Windows! Produtividade caiu enquanto aprendem Linux." },
+        "nao": { "pop": 5, "eco": -20, "meio": 0, "tec": 0, "msg": "Tudo continua fácil de usar. Pagamos milhões em licenças de software." }
+    },
+    {
+        "titulo": "IMPRESSORA 3D DE CASAS",
+        "texto": "Testar construção de casas populares com impressoras 3D gigantes de concreto. Rápido, mas tira emprego de pedreiros.",
+        "sim": { "pop": 15, "eco": 10, "meio": -5, "tec": 35, "msg": "Casas entregues em recorde! Sindicato da construção civil protesta." },
+        "nao": { "pop": -10, "eco": 0, "meio": 0, "tec": -10, "msg": "Obras seguem lentas e manuais. Empregos mantidos." }
+    },
+    {
+        "titulo": "APP DE DENÚNCIA AMBIENTAL",
+        "texto": "Lançar app gamificado para cidadão denunciar crimes ambientais. Trolls podem lotar o sistema de denúncias falsas.",
+        "sim": { "pop": 5, "eco": -5, "meio": 25, "tec": 15, "msg": "Fiscalização bombando! Filtar os trolls custa horas dos servidores." },
+        "nao": { "pop": 0, "eco": 0, "meio": -10, "tec": 0, "msg": "Fiscalização depende de fiscais. O desmatamento ocorre escondido." }
+    },
+    {
+        "titulo": "VÍCIO EM TELAS",
+        "texto": "Psicólogos alertam para epidemia de vício em celular nas escolas. Proibir uso em sala ou integrar na aula?",
+        "sim": { "pop": 10, "eco": 0, "meio": 0, "tec": -10, "msg": "Proibido! Alunos conversam mais, mas perdem habilidades digitais." },
+        "nao": { "pop": -5, "eco": 0, "meio": 0, "tec": 10, "msg": "Celular liberado. Alunos distraídos, mas conectados." }
+    },
+    {
+        "titulo": "RÁDIO DIGITAL PIRATA",
+        "texto": "Rádios comunitárias digitais interferem no sinal do aeroporto. Derrubar o sinal ou regularizar com equipamentos caros?",
+        "sim": { "pop": -15, "eco": 0, "meio": 0, "tec": 10, "msg": "Sinal derrubado. A voz da comunidade foi silenciada." },
+        "nao": { "pop": 10, "eco": -15, "meio": 0, "tec": 5, "msg": "Governo pagou filtros de sinal. Aviões seguros e rádios no ar." }
+    },
+    {
+        "titulo": "RECONHECIMENTO DE PLACA",
+        "texto": "Cercar o DF com câmeras que leem placas para IPVA atrasado. Eficiente ou 'indústria da multa' automatizada?",
+        "sim": { "pop": -25, "eco": 35, "meio": 0, "tec": 15, "msg": "Cofres cheios! Motoristas furiosos com a fiscalização implacável." },
+        "nao": { "pop": 10, "eco": -15, "meio": 0, "tec": -5, "msg": "Fiscalização por blitz. Muitos sonegadores escapam." }
+    },
+    {
+        "titulo": "CORREDOR DE DRONES",
+        "texto": "Criar 'rodovias aéreas' exclusivas para drones sobre o Parque da Cidade. Ruído constante sobre área de lazer.",
+        "sim": { "pop": -15, "eco": 20, "meio": -10, "tec": 25, "msg": "Logística aérea avançada! O parque perdeu o silêncio e a paz." },
+        "nao": { "pop": 10, "eco": -10, "meio": 5, "tec": -10, "msg": "Parque silencioso. Drones continuam voando perigosamente entre prédios." }
+    },
+    {
+        "titulo": "HOME OFFICE OBRIGATÓRIO",
+        "texto": "Decretar Home Office permanente para quem pode, para reduzir CO2. Restaurantes do centro comercial vão falir.",
+        "sim": { "pop": 10, "eco": -25, "meio": 30, "tec": 10, "msg": "Trânsito sumiu, ar puro! O centro da cidade virou um deserto fantasma." },
+        "nao": { "pop": -5, "eco": 15, "meio": -15, "tec": 0, "msg": "Vida normal. Engarrafamentos e restaurantes lotados." }
+    },
+    {
+        "titulo": "WIFI NO CERRADO",
+        "texto": "Instalar torres de internet em áreas de proteção ambiental para monitoramento. Obras podem danificar o solo.",
+        "sim": { "pop": 5, "eco": -5, "meio": -10, "tec": 20, "msg": "Dados em tempo real! Tratores deixaram cicatrizes na mata." },
+        "nao": { "pop": 0, "eco": 0, "meio": 5, "tec": -10, "msg": "Mata preservada. Continuamos sem dados do que acontece lá dentro." }
+    },
+    {
+        "titulo": "IA NA SAÚDE",
+        "texto": "Usar IA para triagem no HRAN. Reduz filas, mas erros de algoritmo podem mandar casos graves para casa.",
+        "sim": { "pop": -10, "eco": 15, "meio": 0, "tec": 25, "msg": "Filas zeradas! Alguns diagnósticos errados causaram escândalo." },
+        "nao": { "pop": 5, "eco": -10, "meio": 0, "tec": -5, "msg": "Triagem humana mantida. Lenta, mas segura." }
+    },
+    {
+        "titulo": "NFT DO PLANALTO",
+        "texto": "Vender NFTs oficiais da arquitetura de Brasília para arrecadar fundos. Críticos dizem que é especulação vazia.",
+        "sim": { "pop": -5, "eco": 25, "meio": -5, "tec": 20, "msg": "Arrecadamos milhões em cripto! O valor caiu semana seguinte." },
+        "nao": { "pop": 0, "eco": 0, "meio": 0, "tec": -5, "msg": "Governo sério não brinca de figurinha digital." }
+    },
+    {
+        "titulo": "ROBÔ BOMBEIRO",
+        "texto": "Comprar robôs caríssimos para combater incêndios florestais. Eles não se cansam nem se intoxicam.",
+        "sim": { "pop": 10, "eco": -20, "meio": 30, "tec": 25, "msg": "Fogo controlado sem risco humano! O orçamento dos bombeiros estourou." },
+        "nao": { "pop": -5, "eco": 10, "meio": -20, "tec": -10, "msg": "Bombeiros humanos heróicos se arriscam na fumaça." }
+    },
+    {
+        "titulo": "SATÉLITE DISTRITAL",
+        "texto": "Lançar um nanossatélite exclusivo do DF para monitorar ocupações irregulares. Custo espacial.",
+        "sim": { "pop": -5, "eco": -30, "meio": 20, "tec": 40, "msg": "Brasília no espaço! Imagens precisas barram invasões, mas custou uma fortuna." },
+        "nao": { "pop": 5, "eco": 10, "meio": -10, "tec": -10, "msg": "Pés no chão. Usamos mapas de papel e fiscais de carro." }
+    },
+    {
+        "titulo": "CHIP DE TRANSPORTE",
+        "texto": "Substituir cartão de ônibus por chip no celular (NFC) obrigatório. Idosos sem celular não conseguem embarcar.",
+        "sim": { "pop": -20, "eco": 15, "meio": 5, "tec": 20, "msg": "Embarque ágil! Idosos protestam na rodoviária sem conseguir passar." },
+        "nao": { "pop": 10, "eco": -5, "meio": -5, "tec": -5, "msg": "Cartão de plástico mantido. Filas nas catracas continuam." }
+    },
+    {
+        "titulo": "ENERGIA DE SERVIDOR",
+        "texto": "Usar o calor gerado por servidores do governo para aquecer piscinas olímpicas públicas no inverno.",
+        "sim": { "pop": 15, "eco": 10, "meio": 10, "tec": 15, "msg": "Engenharia criativa! Nadadores felizes, energia reaproveitada." },
+        "nao": { "pop": 0, "eco": -5, "meio": -5, "tec": 0, "msg": "Calor desperdiçado. Piscinas frias." }
+    },
+    {
+        "titulo": "CONCRETO INTELIGENTE",
+        "texto": "Recapear a W3 com asfalto que absorve poluição e gera dados de tráfego. Preço triplo do asfalto comum.",
+        "sim": { "pop": 5, "eco": -30, "meio": 25, "tec": 20, "msg": "A W3 é a via do futuro! O cofre do DER está vazio." },
+        "nao": { "pop": -5, "eco": 10, "meio": -10, "tec": -5, "msg": "Asfalto comum e buracos tapados. Poluição segue igual." }
+    },
+    {
+        "titulo": "CENSURA ALGORÍTMICA",
+        "texto": "Usar algoritmo para bloquear automaticamente críticas ofensivas ao governo nas redes sociais oficiais.",
+        "sim": { "pop": -30, "eco": 0, "meio": 0, "tec": 15, "msg": "Redes limpas e elogiosas. Acusação de censura e ditadura digital." },
+        "nao": { "pop": 10, "eco": 0, "meio": 0, "tec": 0, "msg": "Comentários tóxicos continuam, mas a liberdade de expressão vive." }
+    },
+    {
+        "titulo": "ESCOLA SEM INTERNET",
+        "texto": "Pais radicais pedem escolas 'offline' para desintoxicar crianças. Seriam ilhas analógicas no DF.",
+        "sim": { "pop": 5, "eco": 0, "meio": 0, "tec": -20, "msg": "Crianças brincam de pega-pega! Mas saem despreparadas para o mercado digital." },
+        "nao": { "pop": -5, "eco": 0, "meio": 0, "tec": 10, "msg": "Tablets na mão. Crianças preparadas, mas ansiosas." }
+    },
+    {
+        "titulo": "TELEMEDICINA RURAL",
+        "texto": "Instalar cabines de consulta online em áreas rurais isoladas, sem médico presencial.",
+        "sim": { "pop": 15, "eco": 15, "meio": 0, "tec": 20, "msg": "Saúde chegou onde não ia! Mas falta o toque humano no exame." },
+        "nao": { "pop": -10, "eco": -10, "meio": 0, "tec": 0, "msg": "Sem cabines. O médico vai lá uma vez por mês, se não chover." }
+    },
+    {
+        "titulo": "LIXO ESPACIAL",
+        "texto": "Pedaço de satélite antigo caiu numa fazenda no DF. Vender a sucata tecnológica ou gastar para limpar o solo contaminado?",
+        "sim": { "pop": -5, "eco": 10, "meio": -15, "tec": 5, "msg": "Vendemos o lixo! O solo ficou radioativo no local." },
+        "nao": { "pop": 5, "eco": -10, "meio": 15, "tec": 0, "msg": "Área descontaminada. Gastamos verba de emergência." }
+    },
+    {
+        "titulo": "BUEIROS INTELIGENTES",
+        "texto": "Sensores em bueiros avisam antes de encherem na chuva. Evita alagamentos na Asa Norte.",
+        "sim": { "pop": 20, "eco": -15, "meio": 10, "tec": 20, "msg": "Sem tesourinhas alagadas! Tecnologia salvou carros e dias de trabalho." },
+        "nao": { "pop": -15, "eco": 5, "meio": -5, "tec": 0, "msg": "Choveu, alagou. A Asa Norte virou Veneza de novo." }
+    },
+    {
+        "titulo": "TRABALHO GIG ECONOMY",
+        "texto": "Regularizar apps de entrega como principal empregador de jovens sem estudo. Baixa desemprego, precariza trabalho.",
+        "sim": { "pop": -10, "eco": 20, "meio": 0, "tec": 10, "msg": "Todos têm 'emprego'. Ninguém tem direitos. A economia gira." },
+        "nao": { "pop": 10, "eco": -20, "meio": 0, "tec": -5, "msg": "Apps limitados. Desemprego sobe, mas a exploração diminui." }
+    }
+]
